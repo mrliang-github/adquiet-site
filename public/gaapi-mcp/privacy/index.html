@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for GAAPI-MCP, explaining how Google Ads API data is accessed, used, stored, and protected under the Google API Services User Data Policy.">
+  <title>Privacy Policy — GAAPI-MCP</title>
+  <link rel="canonical" href="https://liangxiaoai.dev/gaapi-mcp/privacy/">
+  <link rel="icon" type="image/png" href="/gaapi-mcp/icon.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="/gaapi-mcp/">
+        <img src="/gaapi-mcp/icon.png" alt="GAAPI-MCP logo" width="38" height="38">
+        GAAPI-MCP
+      </a>
+      <div class="nav-links">
+        <a href="/gaapi-mcp/">Overview</a>
+        <a href="/gaapi-mcp/privacy/">Privacy Policy</a>
+        <a href="/gaapi-mcp/terms/">Terms of Service</a>
+        <a href="mailto:support@liangxiaoai.dev">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="document">
+    <div class="eyebrow">Legal · Google API Data Disclosure</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Application: GAAPI-MCP · Operator: Liangxiao (liangxiaoai.dev) · Last updated: December 18, 2026</p>
+
+    <!-- 摘要框：帮助 Google OAuth 审核人员快速核对核心隐私承诺 -->
+    <div class="notice">
+      <strong>Short version:</strong> GAAPI-MCP is a private, owner-operated Google Ads API analytics and campaign management tool. It accesses Google Ads data solely for authorized first-party accounts via OAuth 2.0, stores credentials and reports in private owner-controlled environments, never sells or shares user data, never uses Google API data to train generalized AI/ML models, and strictly complies with the Google API Services User Data Policy (including Limited Use requirements).
+    </div>
+
+    <h2>1. Scope and Operator</h2>
+    <p>This Privacy Policy describes how <strong>GAAPI-MCP</strong> (hosted at <a href="https://liangxiaoai.dev/gaapi-mcp/">https://liangxiaoai.dev/gaapi-mcp/</a>) accesses, uses, stores, and protects data obtained through Google APIs.</p>
+    <p>GAAPI-MCP is operated by Liangxiao (<a href="https://liangxiaoai.dev/">liangxiaoai.dev</a>, contact: <a href="mailto:support@liangxiaoai.dev">support@liangxiaoai.dev</a>) strictly as an internal, owner-operated tool for analyzing and managing the operator's own authorized Google Ads accounts. GAAPI-MCP does not offer public user registration, does not onboard external third-party clients, and does not operate as a multi-tenant commercial service.</p>
+
+    <h2>2. Google API Data Accessed</h2>
+    <p>When explicitly authorized by the account owner via Google OAuth 2.0, GAAPI-MCP requests only the official Google Ads API scope:</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/adwords</code> — allows authenticated access to the Google Ads API for reporting and campaign management on authorized accounts.</li>
+    </ul>
+    <p>Within this scope, GAAPI-MCP accesses only Google Ads account data required for reporting and owner-approved management, including:</p>
+    <ul>
+      <li><strong>Account and campaign structure:</strong> customer IDs, campaign names and settings, ad groups, ads, keywords, and negative keyword lists;</li>
+      <li><strong>Performance and reporting metrics:</strong> impressions, clicks, cost, CTR, conversions, conversion values, search term reports, and date-segmented performance statistics; and</li>
+      <li><strong>Campaign configuration parameters:</strong> daily budgets, bidding strategies, bids, and enabled/paused statuses needed to review and execute authorized adjustments.</li>
+    </ul>
+    <p>GAAPI-MCP does <strong>not</strong> request or access unrelated Google services such as Gmail, Google Drive, Google Contacts, Google Photos, Calendar, or personal browsing history.</p>
+
+    <h2>3. How We Use Google User Data</h2>
+    <p>Data accessed via the Google Ads API is used strictly for the following internal purposes on the owner's authorized accounts:</p>
+    <ul>
+      <li><strong>Analytics and performance reporting:</strong> aggregating and analyzing campaign spend, conversion efficiency, search term quality, and period-over-period performance trends;</li>
+      <li><strong>Local MCP-assisted workflows:</strong> providing structured query summaries and diagnostics to the authorized operator inside a private local Model Context Protocol (MCP) environment; and</li>
+      <li><strong>Operator-approved campaign management:</strong> applying explicitly reviewed and authorized updates such as budget changes, bid adjustments, negative keyword additions, and pausing or enabling campaigns, ad groups, or keywords.</li>
+    </ul>
+
+    <h2>4. Google API Services User Data Policy &amp; Limited Use</h2>
+    <p>GAAPI-MCP's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer" target="_blank">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>In particular, GAAPI-MCP adheres to the following strict prohibitions:</p>
+    <ul>
+      <li>We do <strong>not</strong> sell, rent, lease, or trade Google Ads data or any Google user data to third parties.</li>
+      <li>We do <strong>not</strong> transfer Google user data to third-party advertising networks, data brokers, information resellers, or creditworthiness/lending determination services.</li>
+      <li>We do <strong>not</strong> use data obtained through Google APIs to develop, improve, or train generalized artificial intelligence (AI) or machine learning (ML) models.</li>
+      <li>We do <strong>not</strong> allow unauthorized humans to read Google user data; access is restricted exclusively to the authorized account owner operating their own accounts.</li>
+    </ul>
+
+    <h2>5. Data Storage, Security, and Credential Isolation</h2>
+    <p>GAAPI-MCP follows defense-in-depth practices to protect OAuth credentials and reporting data:</p>
+    <ul>
+      <li><strong>Encrypted transport:</strong> All requests between GAAPI-MCP and Google API endpoints are transmitted over HTTPS/TLS.</li>
+      <li><strong>Credential protection:</strong> OAuth 2.0 client secrets, access tokens, and refresh tokens are stored strictly in private, access-controlled local files (restricted to the operating user) and are never embedded in client-side browser code or committed to public repositories.</li>
+      <li><strong>Local private storage:</strong> Cached reporting snapshots and diagnostic logs are stored locally on owner-controlled hardware rather than on shared public third-party databases.</li>
+      <li><strong>Quota and rate-limit safety:</strong> Sync routines use incremental date windows, local caching, and exponential backoff to minimize redundant API calls.</li>
+    </ul>
+
+    <h2>6. Data Sharing and Third-Party Disclosure</h2>
+    <p>GAAPI-MCP does not share Google Ads data with external third parties. Data is transmitted solely to Google's official API endpoints to authenticate requests, fetch reports, or execute owner-authorized campaign changes, unless disclosure is strictly required to comply with applicable law or valid legal process.</p>
+
+    <h2>7. Data Retention, Deletion, and Revoking Access</h2>
+    <p>Cached performance snapshots are retained locally only for as long as needed for historical campaign comparison and internal performance tracking.</p>
+    <ul>
+      <li><strong>Revoke OAuth access immediately:</strong> The authorized Google account owner may revoke GAAPI-MCP's access at any time from Google Account Security Permissions at <a href="https://myaccount.google.com/permissions" rel="noopener noreferrer" target="_blank">https://myaccount.google.com/permissions</a>. Revocation immediately invalidates stored OAuth tokens.</li>
+      <li><strong>Delete stored data:</strong> Local token files and cached report databases may be deleted immediately from the local workspace at any time. You may also submit a data deletion or privacy inquiry to <a href="mailto:support@liangxiaoai.dev">support@liangxiaoai.dev</a>, and any associated records will be removed within 7 business days.</li>
+    </ul>
+
+    <h2>8. Children's Privacy</h2>
+    <p>GAAPI-MCP is a business and developer advertising analytics tool not intended for individuals under the age of 18 (or the applicable age of digital consent). It does not knowingly collect personal information from children.</p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>If GAAPI-MCP's data handling practices change, this Privacy Policy will be updated at <a href="https://liangxiaoai.dev/gaapi-mcp/privacy/">https://liangxiaoai.dev/gaapi-mcp/privacy/</a> with a revised "Last updated" date prior to the changes taking effect.</p>
+
+    <h2>10. Contact Information</h2>
+    <p>If you have any questions about this Privacy Policy, Google API data usage, or security practices for GAAPI-MCP, please contact:</p>
+    <ul>
+      <li><strong>Email:</strong> <a href="mailto:support@liangxiaoai.dev">support@liangxiaoai.dev</a></li>
+      <li><strong>Application Home Page:</strong> <a href="https://liangxiaoai.dev/gaapi-mcp/">https://liangxiaoai.dev/gaapi-mcp/</a></li>
+      <li><strong>Terms of Service:</strong> <a href="https://liangxiaoai.dev/gaapi-mcp/terms/">https://liangxiaoai.dev/gaapi-mcp/terms/</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    <div class="shell footer-row">
+      <span>GAAPI-MCP Privacy Policy</span>
+      <div class="footer-links">
+        <a href="https://liangxiaoai.dev/gaapi-mcp/">Overview</a>
+        <a href="https://liangxiaoai.dev/gaapi-mcp/terms/">Terms of Service</a>
+        <a href="mailto:support@liangxiaoai.dev">support@liangxiaoai.dev</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

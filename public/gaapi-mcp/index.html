@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="GAAPI-MCP is a private, owner-operated Google Ads API analytics and campaign management tool with local Model Context Protocol (MCP) integration.">
+  <title>GAAPI-MCP — Private Google Ads API Analytics &amp; Management Tool</title>
+  <link rel="canonical" href="https://liangxiaoai.dev/gaapi-mcp/">
+  <link rel="icon" type="image/png" href="/gaapi-mcp/icon.png">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <!-- 顶部导航：保持与应用名称 GAAPI-MCP 及三大合规页完全一致 -->
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="/gaapi-mcp/">
+        <img src="/gaapi-mcp/icon.png" alt="GAAPI-MCP logo" width="38" height="38">
+        GAAPI-MCP
+      </a>
+      <div class="nav-links">
+        <a href="/gaapi-mcp/">Overview</a>
+        <a href="/gaapi-mcp/privacy/">Privacy Policy</a>
+        <a href="/gaapi-mcp/terms/">Terms of Service</a>
+        <a href="mailto:support@liangxiaoai.dev">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 首屏介绍：清晰阐明工具用途、内部自用定位与精确的合规链接 -->
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">Internal Google Ads API Tool · MCP Workflow</div>
+          <h1>GAAPI-MCP</h1>
+          <p class="hero-copy">
+            GAAPI-MCP is a private, owner-operated Google Ads API analytics and campaign management tool built for first-party account reporting, performance diagnostics, and operator-approved campaign optimization over local Model Context Protocol (MCP) workflows.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="https://liangxiaoai.dev/gaapi-mcp/privacy/">Privacy Policy</a>
+            <a class="button" href="https://liangxiaoai.dev/gaapi-mcp/terms/">Terms of Service</a>
+          </div>
+          <div class="trust-row">
+            <span>Internal &amp; Owner-Operated Only</span>
+            <span>Official Google Ads API</span>
+            <span>Google Limited Use Compliant</span>
+          </div>
+        </div>
+
+        <!-- 右侧关键参数卡片：方便审核人员一眼核对定位、权限与安全策略 -->
+        <aside class="hero-panel" aria-label="GAAPI-MCP architecture summary">
+          <div class="panel-top">
+            <div class="panel-brand">
+              <img src="/gaapi-mcp/icon.png" alt="GAAPI-MCP icon" width="54" height="54">
+              <div>
+                <strong>GAAPI-MCP</strong>
+                <small>Operated by Liangxiao · liangxiaoai.dev</small>
+              </div>
+            </div>
+            <span class="status-pill">Private Use</span>
+          </div>
+          <ul class="panel-list">
+            <li>
+              <b>01</b>
+              <span><strong>Scope:</strong> Strictly limited to authorized first-party Google Ads accounts owned and managed by the developer. Not open to public sign-up or external clients.</span>
+            </li>
+            <li>
+              <b>02</b>
+              <span><strong>OAuth 2.0 Access:</strong> Uses the official <code>https://www.googleapis.com/auth/adwords</code> scope with locally stored credentials and owner-initiated authorization.</span>
+            </li>
+            <li>
+              <b>03</b>
+              <span><strong>Human-in-the-Loop Control:</strong> All budget, bid, status, and negative keyword mutations require explicit operator confirmation before calling the Google Ads API.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 核心功能拆解：与 Google Ads API Basic Access 申请口径严格对齐 -->
+    <section class="section soft">
+      <div class="shell">
+        <div class="section-heading">
+          <div class="eyebrow">What GAAPI-MCP Does</div>
+          <h2>Structured reporting and controlled campaign operations.</h2>
+          <p>Designed to replace repetitive manual exports with reproducible GAQL queries, anomaly checks, and carefully reviewed campaign adjustments.</p>
+        </div>
+        <div class="grid three">
+          <article class="card">
+            <span class="card-number">01</span>
+            <h3>Performance Analytics &amp; Reporting</h3>
+            <p>Executes Google Ads Query Language (GAQL) reporting queries across campaigns, ad groups, ads, keywords, and search terms to track spend, clicks, conversions, CPA, and ROAS locally.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">02</span>
+            <h3>Operator-Approved Campaign Operations</h3>
+            <p>Supports controlled campaign management actions on authorized accounts—including adjusting daily budgets and bids, pausing or enabling campaigns and ad groups, and updating negative keyword lists.</p>
+          </article>
+          <article class="card">
+            <span class="card-number">03</span>
+            <h3>Quota-Safe Local MCP Integration</h3>
+            <p>Exposes structured reporting and management actions through a private local MCP interface with incremental date syncs, local caching, and exponential backoff to stay safely within Google Ads API rate limits.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 数据隐私与合规承诺模块：直接回应 Google OAuth 品牌验证与 Limited Use 要求 -->
+    <section class="section">
+      <div class="shell">
+        <div class="privacy-band">
+          <div>
+            <div class="eyebrow">Data Protection &amp; API Compliance</div>
+            <h2>Built around Google API User Data Policy and strict credential isolation.</h2>
+          </div>
+          <ul class="privacy-list">
+            <li><strong>Internal Use Only:</strong> GAAPI-MCP is used exclusively by its developer to analyze and manage their own authorized Google Ads accounts. No third-party users or external advertiser tenants are onboarded.</li>
+            <li><strong>Limited Use Compliance:</strong> Use and transfer of information received from Google APIs adheres strictly to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+            <li><strong>Zero Selling &amp; Zero AI Model Training:</strong> Google Ads account data is never sold, rented, shared with data brokers, or used to develop, improve, or train generalized AI or machine learning models.</li>
+            <li><strong>Revocable Local Credentials:</strong> OAuth refresh tokens and API credentials remain in access-restricted local storage and can be revoked at any time via Google Account Security settings.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 底部支持与合规入口：提供域名邮箱与明确文档链接 -->
+    <section class="section soft">
+      <div class="shell">
+        <div class="cta">
+          <div>
+            <h2>Compliance Documentation &amp; Operator Contact</h2>
+            <p>
+              GAAPI-MCP is developed and maintained by Liangxiao (<a href="https://liangxiaoai.dev/">liangxiaoai.dev</a>). For verification, privacy, or API compliance inquiries, contact <a href="mailto:support@liangxiaoai.dev">support@liangxiaoai.dev</a>.
+            </p>
+          </div>
+          <div class="actions">
+            <a class="button primary" href="https://liangxiaoai.dev/gaapi-mcp/privacy/">Privacy Policy</a>
+            <a class="button" style="color:#2563eb;border-color:#bfdbfe" href="https://liangxiaoai.dev/gaapi-mcp/terms/">Terms of Service</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell footer-row">
+      <span>GAAPI-MCP · Operated by Liangxiao (liangxiaoai.dev)</span>
+      <div class="footer-links">
+        <a href="https://liangxiaoai.dev/gaapi-mcp/">Overview</a>
+        <a href="https://liangxiaoai.dev/gaapi-mcp/privacy/">Privacy Policy</a>
+        <a href="https://liangxiaoai.dev/gaapi-mcp/terms/">Terms of Service</a>
+        <a href="mailto:support@liangxiaoai.dev">support@liangxiaoai.dev</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

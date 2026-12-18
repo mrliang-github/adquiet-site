@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <defs>
+    <!-- 深海蓝到科技蓝的渐变背景，与站点 /assets/styles.css 主题色一致 -->
+    <linearGradient id="bg" x1="12" y1="8" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1736"/>
+      <stop offset="55%" stop-color="#17336E"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#BFDBFE"/>
+    </linearGradient>
+  </defs>
+  <!-- 圆角方形底板，满足 Google Auth Platform 120x120 徽标规范 -->
+  <rect width="120" height="120" rx="26" fill="url(#bg)"/>
+  <rect x="2" y="2" width="116" height="116" rx="24" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+
+  <!-- 三根递增的数据柱，象征 Google Ads 投放指标与转化分析 -->
+  <rect x="26" y="64" width="16" height="28" rx="6" fill="url(#bar)" fill-opacity="0.82"/>
+  <rect x="52" y="48" width="16" height="44" rx="6" fill="url(#bar)" fill-opacity="0.92"/>
+  <rect x="78" y="32" width="16" height="60" rx="6" fill="#FFFFFF"/>
+
+  <!-- 顶部连线与节点，象征 MCP 协议自动化连接与投放调控 -->
+  <path d="M34 50L60 36L86 22" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="34" cy="50" r="5" fill="#6EE7B7"/>
+  <circle cx="60" cy="36" r="5" fill="#6EE7B7"/>
+  <circle cx="86" cy="22" r="6" fill="#6EE7B7" stroke="#0B1736" stroke-width="2.5"/>
+</svg>
