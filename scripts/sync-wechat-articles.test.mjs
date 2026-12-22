@@ -22,10 +22,13 @@ test('public body keeps examples while excluding source metadata and editorial c
   assert(withPrices.includes('花了 \\$6.86，不到 \\$15.47'))
   assert(withPrices.includes('`$1.64`'))
   assert(withPrices.includes('echo $100'))
+  // 验证包含 metadata: 的普通权限字段不会被误判为危险的 data: 协议
+  const withPermissionScope = prepareArticle('飞书只读权限示例：`drive:drive.metadata:readonly`。', sample)
+  assert(withPermissionScope.includes('drive:drive.metadata:readonly'))
 })
 
 test('incomplete sources, local paths and active embedded content cannot be imported', () => {
-  for (const body of ['[后续阅读](待替换：公众号链接)', 'file:///Users/example/private.png', '<script>alert(1)</script>', '[链接](javascript:alert)', '[链接](https://user:password@example.com)', '[链接](//example.com)', '尚未发布']) {
+  for (const body of ['[后续阅读](待替换：公众号链接)', 'file:///Users/example/private.png', '<script>alert(1)</script>', '[链接](javascript:alert)', '[链接](data:text/html,hi)', '![Uploading file...083sk]()', '[链接](https://user:password@example.com)', '[链接](//example.com)', '尚未发布']) {
     assert.throws(() => prepareArticle(body, sample))
   }
   assert.throws(() => prepareArticle('正文', { ...sample, sourceFile: '../private.md' }))

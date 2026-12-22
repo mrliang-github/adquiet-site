@@ -30,8 +30,13 @@ export function prepareArticle(source, article) {
   if (/(?:待替换[：:]|\/Users\/|file:\/\/|preview-only|未发布|建议配图[：:]|标题备选[：:]|核心关键词[：:])/i.test(body)) {
     throw new Error(`Unresolved editorial content: ${article.slug}`)
   }
-  if (/<(?:script|iframe|object|embed|form)\b|\bon\w+\s*=|(?:javascript|vbscript|data):/i.test(body)) {
+  // 使用单词边界 \b 匹配危险协议前缀，避免把飞书权限名 drive:drive.metadata:readonly 里的 metadata: 误判为 data: 协议
+  if (/<(?:script|iframe|object|embed|form)\b|\bon\w+\s*=|\b(?:javascript|vbscript|data):/i.test(body)) {
     throw new Error(`Unsafe embedded content: ${article.slug}`)
+  }
+  // 拦截空的图片引用（例如未上传完成的 ![Uploading file...]() 残留），防止破图上线
+  if (/!\[[^\]]*\]\(\s*\)/.test(body)) {
+    throw new Error(`Empty image link: ${article.slug}`)
   }
   const links = [...body.matchAll(/!?\[[^\]]*\]\(([^\s)]+)(?:\s+"[^"]*")?\)/g)].map(m => m[1])
   for (const href of links) {
