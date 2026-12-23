@@ -130,7 +130,9 @@ export const projects: ProjectItem[] = [
     status: '中国区 App Store',
     description: '记下理发、换床单、换滤芯等低频小事上次发生的时间，通过小组件随时看距今过了多少天。',
     audience: '总记不清换床单、净水器换芯或宠物驱虫过了多久的人',
-    href: 'https://apps.apple.com/cn/app/%E4%B8%8A%E6%AC%A1-lasti/id6757007544',
+    // 指向独立子域名中文官网，承接主站导流并同步为子域名提供高质量内链
+    href: 'https://lasti.liangxiaoai.dev/zh/',
+    ctaLabel: '访问产品官网 ↗',
     external: true,
     icon: '/icons/projects/lasti.webp',
     // 首页精选代表作 5/6
