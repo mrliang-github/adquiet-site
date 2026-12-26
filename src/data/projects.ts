@@ -72,7 +72,9 @@ export const projects: ProjectItem[] = [
     description: '用支持激光雷达的 iPhone 扫描房间生成 2D/3D 户型图，核对实测尺寸并导出 PDF 报告。',
     audience: '自装看房业主、室内设计师与房产经纪现场量房复尺',
     details: '扫描估算值与卷尺实测值分开保留，支持为墙面、门窗与管线位置添加现场照片和备注。',
-    href: 'https://apps.apple.com/cn/app/%E5%BF%AB%E9%87%8F%E6%88%BF-%E6%88%BF%E9%97%B4%E6%B5%8B%E9%87%8F%E4%B8%8E3d%E6%88%B7%E5%9E%8B%E5%9B%BE/id6823888335',
+    // 指向独立子域名中文官网，承接主站导流并传递高质量站内权重点
+    href: 'https://roommark.liangxiaoai.dev/zh/',
+    ctaLabel: '访问产品官网 ↗',
     external: true,
     icon: '/icons/projects/kuailiangfang.webp',
     // 首页精选代表作 1/6
@@ -116,7 +118,9 @@ export const projects: ProjectItem[] = [
     status: '中国区 App Store',
     description: '在手机本地对比相似连拍照、集中筛查截图与大体积视频，按年月清理和整理相册空间。',
     audience: '手机存储空间吃紧、相册攒满截图与连拍照的 iPhone 用户',
-    href: 'https://apps.apple.com/cn/app/photospace-%E7%9B%B8%E5%86%8C%E6%B8%85%E7%90%86%E4%B8%8E%E6%95%B4%E7%90%86/id6755833132',
+    // 指向独立子域名中文官网，承接主站导流并传递高质量站内权重点
+    href: 'https://photospace.liangxiaoai.dev/zh/',
+    ctaLabel: '访问产品官网 ↗',
     external: true,
     icon: '/icons/projects/photospace.webp',
     // 首页精选代表作 4/6
@@ -146,7 +150,9 @@ export const projects: ProjectItem[] = [
     status: '中国区 App Store',
     description: '在手机本地离线合并、压缩、分割 PDF，也支持把照片与扫描图片快速转成 PDF。',
     audience: '不愿把合同、简历或证件上传云端处理的职场人与学生',
-    href: 'https://apps.apple.com/cn/app/pdf-snap-%E5%8E%8B%E7%BC%A9-%E5%90%88%E5%B9%B6%E4%B8%8E%E5%88%86%E5%89%B2/id6743408614',
+    // 指向独立子域名中文官网，承接主站导流并传递高质量站内权重点
+    href: 'https://pdfsnap.liangxiaoai.dev/zh/',
+    ctaLabel: '访问产品官网 ↗',
     external: true,
     icon: '/icons/projects/pdf-snap.webp',
     // 首页精选代表作 6/6
